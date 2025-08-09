@@ -1,0 +1,7 @@
+{
+  "bot_token": "your_bot_token",
+  "owner_id": 123123123,
+  "match_timeout_seconds": 120,
+  "persist_interval_seconds": 5,
+  "log_level": "INFO"
+}
